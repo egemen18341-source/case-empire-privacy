@@ -108,9 +108,14 @@
             <li>Crash Reports and Performance Analytics</li>
         </ul>
 
-        <p><strong>B. Game Progression & Saved Data:</strong> Your player name, inventory skins, coins, XP, and rank progression are <strong>stored locally on your device</strong>. We do not store your progression on external cloud servers without explicit notice.</p>
+        <p><strong>B. Game Progression & Saved Data:</strong> Your player name, inventory skins, coins, XP, and rank progression are stored locally on your device <strong>and synchronized to our secure cloud database (Supabase)</strong>, linked to an automatically created <strong>anonymous account</strong>. This lets your progress survive reinstalls and powers the online mini-games. <strong>No email address, password, or identity information is ever requested or collected</strong> — the account is fully anonymous.</p>
 
-        <h2>2. Advertising & Third-Party SDKs</h2>
+        <h2>2. Cloud Save & Online Features</h2>
+        <p>The app automatically creates an anonymous account (a random identifier, not linked to your identity) and syncs the following to our cloud database: your anonymous account ID, your chosen player name, and your game progression (coins, XP, inventory, statistics).</p>
+        <p>In online multiplayer mini-games (Crash, Roulette, Skin Jackpot, Case Battle), your player name and your bets/game actions may be visible to other players in real time as part of normal gameplay.</p>
+        <p>Supabase Privacy Policy: <a href="https://supabase.com/privacy" target="_blank">supabase.com/privacy</a></p>
+
+        <h2>3. Advertising & Third-Party SDKs</h2>
         <p>Our application uses third-party advertising networks to display rewarded video advertisements. We use the <strong>Appodeal SDK</strong>, which acts as a mediation platform integrating multiple ad partners including <strong>Google AdMob</strong>.</p>
         <p>These advertising networks may collect device identifiers (such as Android Advertising ID) and non-personal usage data to deliver relevant advertisements and measure ad performance.</p>
         <p>For users in the European Economic Area (EEA) and United Kingdom (UK), we or our advertising partners obtain consent for personalized advertisements via a Consent Management Platform (CMP) compliant with applicable privacy regulations.</p>
@@ -120,39 +125,42 @@
             <li><a href="https://policies.google.com/technologies/ads" target="_blank">Google AdMob & AdSense Privacy Policy</a></li>
         </ul>
 
-        <h2>3. Children's Privacy</h2>
+        <h2>4. Children's Privacy</h2>
         <p>Case Empire Simulator is a simulation game intended for audiences aged 13 and older. We do not knowingly collect personal data from children under the age of 13.</p>
 
-        <h2 id="deletion">4. User Data Deletion Policy & Instructions</h2>
+        <h2 id="deletion">5. User Data Deletion Policy & Instructions</h2>
         <div class="deletion-box">
             <h3>How to Delete Your Game & Technical Data</h3>
             <p>In accordance with Google Play User Data policies, users have full control over their data and can request deletion at any time:</p>
             
-            <p><strong>1. Instant Deletion of Local Game Progression:</strong></p>
-            <p>Since your gameplay data (player name, inventory items, coins, rank, and statistics) is stored locally on your device, you can permanently delete all game data immediately by:</p>
+            <p><strong>1. Deleting Local (On-Device) Data:</strong></p>
+            <p>The copy of your gameplay data stored on your device (player name, inventory items, coins, rank, and statistics) is deleted immediately by:</p>
             <ol>
                 <li>Opening your device's <strong>Settings &rarr; Apps &rarr; Case Empire Simulator &rarr; Storage</strong> and tapping <strong>Clear Storage / Clear Data</strong>.</li>
-                <li>Or simply <strong>uninstalling</strong> the Case Empire Simulator app from your device.</li>
+                <li>Or <strong>uninstalling</strong> the Case Empire Simulator app from your device.</li>
             </ol>
+            <p><em>Note:</em> this removes the data from your device only. The cloud copy linked to your anonymous account remains on our servers until you request its deletion (see below).</p>
 
-            <p><strong>2. Requesting Deletion of Advertising & Telemetry Data:</strong></p>
-            <p>If you wish to request the deletion of any advertising identifiers or technical telemetry processed by our ad partners, follow these steps:</p>
+            <p><strong>2. Requesting Deletion of Cloud Save, Advertising & Telemetry Data:</strong></p>
+            <p>To delete your anonymous cloud account and its game data, or any advertising identifiers / technical telemetry processed by our ad partners:</p>
             <ol>
                 <li>Send an email to our Data Protection Support at <a href="mailto:nichustudios@gmail.com?subject=Data%20Deletion%20Request%20-%20Case%20Empire%20Simulator">nichustudios@gmail.com</a> with the subject line <strong>"Data Deletion Request - Case Empire Simulator"</strong>.</li>
-                <li>In your email, include your request to purge any associated advertising logs or analytics linked to your device identifier.</li>
+                <li>Include your in-game player name so we can locate your anonymous account, and state what you want deleted (cloud save data and/or advertising logs linked to your device identifier).</li>
+                <li>Requests are processed within <strong>7 business days</strong>.</li>
             </ol>
 
             <p><strong>3. Data Types Deleted & Retention Schedule:</strong></p>
             <ul>
                 <li><strong>Local Game Data (Nickname, Inventory, Balance):</strong> Deleted <strong>immediately (0 days)</strong> upon app uninstallation or clearing app storage.</li>
+                <li><strong>Cloud Save Data (anonymous account ID, player name, progression):</strong> Deleted within <strong>7 business days</strong> of an email deletion request.</li>
                 <li><strong>Advertising & Analytics Telemetry (Device AAID, IP level geo):</strong> Requests submitted via email are processed within <strong>7 business days</strong>. Partner advertising logs are automatically anonymized or purged within standard retention windows of <strong>30 to 90 days</strong>.</li>
             </ul>
         </div>
 
-        <h2>5. Security & Data Retention</h2>
+        <h2>6. Security & Data Retention</h2>
         <p>We take reasonable measures to protect your game progression and technical data from unauthorized access or alteration. We do not sell your personal information to third parties.</p>
 
-        <h2>6. Contact Us</h2>
+        <h2>7. Contact Us</h2>
         <p>If you have any questions or requests regarding this Privacy Policy or your data deletion rights, please contact us at:</p>
         <ul>
             <li><strong>Developer Support Email:</strong> <a href="mailto:nichustudios@gmail.com">nichustudios@gmail.com</a></li>
