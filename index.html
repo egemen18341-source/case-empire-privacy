@@ -89,10 +89,41 @@
             color: var(--text-secondary);
             text-align: center;
         }
+        .langbar {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 24px;
+        }
+        .langbar button {
+            font: inherit;
+            font-weight: 600;
+            font-size: 0.9rem;
+            padding: 8px 18px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background-color: rgba(0, 0, 0, 0.25);
+            color: var(--text-secondary);
+            cursor: pointer;
+        }
+        .langbar button[aria-pressed="true"] {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+        [hidden] {
+            display: none;
+        }
     </style>
 </head>
 <body>
     <div class="container">
+
+        <div class="langbar">
+            <button type="button" data-lang="en" aria-pressed="true">English</button>
+            <button type="button" data-lang="tr" aria-pressed="false">T&uuml;rk&ccedil;e</button>
+        </div>
+
+        <!-- ─────────────────────────────  ENGLISH  ───────────────────────────── -->
+        <div id="en">
         <h1>Privacy Policy & User Data Deletion</h1>
         <div class="date">Effective Date: July 14, 2026 &nbsp;|&nbsp; Application: Case Empire Simulator</div>
 
@@ -132,7 +163,7 @@
         <div class="deletion-box">
             <h3>How to Delete Your Game & Technical Data</h3>
             <p>In accordance with Google Play User Data policies, users have full control over their data and can request deletion at any time:</p>
-            
+
             <p><strong>1. Deleting Local (On-Device) Data:</strong></p>
             <p>The copy of your gameplay data stored on your device (player name, inventory items, coins, rank, and statistics) is deleted immediately by:</p>
             <ol>
@@ -165,10 +196,127 @@
         <ul>
             <li><strong>Developer Support Email:</strong> <a href="mailto:nichustudios@gmail.com">nichustudios@gmail.com</a></li>
         </ul>
+        </div>
+
+        <!-- ─────────────────────────────  TÜRKÇE  ───────────────────────────── -->
+        <div id="tr" hidden>
+        <h1>Gizlilik Politikas&#305; ve Kullan&#305;c&#305; Verisi Silme</h1>
+        <div class="date">Y&uuml;r&uuml;rl&uuml;k Tarihi: 14 Temmuz 2026 &nbsp;|&nbsp; Uygulama: Case Empire Simulator</div>
+
+        <p>Case Empire Simulator ("biz" veya "bize"), gizliliğinize saygı duyar. Bu Gizlilik Politikası, Android cihazlarda <strong>Case Empire Simulator</strong> mobil uygulamamızı kullandığınızda bilgilerinizi nasıl topladığımızı, kullandığımızı ve koruduğumuzu; ayrıca verilerinizi nasıl yönetebileceğinizi veya silebileceğinizi açıklar.</p>
+
+        <h2>1. Topladığımız Bilgiler</h2>
+        <p><strong>A. Kişisel Olmayan ve Teknik Veriler:</strong> Biz ve üçüncü taraf reklam iş ortaklarımız, oyun deneyimini sağlamak ve geliştirmek amacıyla kişisel olarak tanımlanamayan teknik bilgileri toplarız:</p>
+        <ul>
+            <li>Cihaz Modeli ve Üreticisi</li>
+            <li>İşletim Sistemi Sürümü (Android)</li>
+            <li>Reklam Kimliği (Google Advertising ID / AAID)</li>
+            <li>IP Adresi ve Genel Konum (Ülke/Bölge düzeyinde)</li>
+            <li>Çökme Raporları ve Performans Analitiği</li>
+        </ul>
+
+        <p><strong>B. Oyun İlerlemesi ve Kayıtlı Veriler:</strong> Oyuncu adınız, envanterinizdeki skinler, coinleriniz, XP'niz ve rütbe ilerlemeniz cihazınızda yerel olarak saklanır <strong>ve güvenli bulut veritabanımıza (Supabase) senkronize edilir</strong>; bu kayıt, otomatik olarak oluşturulan bir <strong>anonim hesaba</strong> bağlanır. Bu sayede ilerlemeniz uygulamayı yeniden kurduğunuzda kaybolmaz ve çevrimiçi mini oyunlar çalışabilir. <strong>Hiçbir e-posta adresi, şifre veya kimlik bilgisi istenmez ve toplanmaz</strong> — hesap tamamen anonimdir.</p>
+
+        <h2>2. Bulut Kaydı ve Çevrimiçi Özellikler</h2>
+        <p>Uygulama otomatik olarak bir anonim hesap oluşturur (kimliğinizle ilişkilendirilmeyen rastgele bir tanımlayıcı) ve şunları bulut veritabanımıza senkronize eder: anonim hesap kimliğiniz, seçtiğiniz oyuncu adı ve oyun ilerlemeniz (coin, XP, envanter, istatistikler).</p>
+        <p>Çevrimiçi çok oyunculu mini oyunlarda (Crash, Rulet, Skin Jackpot, Case Battle) oyuncu adınız ile bahisleriniz ve oyun içi hareketleriniz, normal oyun akışının bir parçası olarak diğer oyunculara gerçek zamanlı görünebilir.</p>
+        <p>Supabase Gizlilik Politikası: <a href="https://supabase.com/privacy" target="_blank">supabase.com/privacy</a></p>
+
+        <h2>3. Reklamcılık ve Üçüncü Taraf SDK'ları</h2>
+        <p>Uygulamamız, ödüllü video reklamları göstermek için üçüncü taraf reklam ağlarını kullanır. Birden fazla reklam iş ortağını (<strong>Google AdMob</strong> dahil) bir araya getiren aracı platform olarak <strong>Appodeal SDK</strong>'sını kullanıyoruz.</p>
+        <p>Bu reklam ağları, ilgili reklamları sunmak ve reklam performansını ölçmek için cihaz tanımlayıcılarını (Android Reklam Kimliği gibi) ve kişisel olmayan kullanım verilerini toplayabilir.</p>
+        <p>Avrupa Ekonomik Alanı (AEA) ve Birleşik Krallık'taki kullanıcılar için, kişiselleştirilmiş reklamlara yönelik izin, ilgili gizlilik düzenlemelerine uygun bir Onay Yönetim Platformu (CMP) aracılığıyla bizim veya reklam ortaklarımız tarafından alınır.</p>
+        <p>İş ortaklarının gizlilik politikaları hakkında daha fazla bilgi için:</p>
+        <ul>
+            <li><a href="https://appodeal.com/privacy-policy/" target="_blank">Appodeal Gizlilik Politikası</a></li>
+            <li><a href="https://policies.google.com/technologies/ads" target="_blank">Google AdMob ve AdSense Gizlilik Politikası</a></li>
+        </ul>
+
+        <h2>4. Çocukların Gizliliği</h2>
+        <p>Case Empire Simulator, 13 yaş ve üzeri kullanıcılara yönelik bir simülasyon oyunudur. 13 yaşın altındaki çocuklardan bilerek kişisel veri toplamayız.</p>
+
+        <h2 id="deletion-tr">5. Kullanıcı Verisi Silme Politikası ve Talimatları</h2>
+        <div class="deletion-box">
+            <h3>Oyun ve Teknik Verilerinizi Nasıl Silersiniz</h3>
+            <p>Google Play Kullanıcı Verileri politikaları uyarınca kullanıcılar verileri üzerinde tam kontrole sahiptir ve istedikleri zaman silinmesini talep edebilir:</p>
+
+            <p><strong>1. Yerel (Cihaz Üzerindeki) Verilerin Silinmesi:</strong></p>
+            <p>Oyun verilerinizin cihazınızda saklanan kopyası (oyuncu adı, envanter eşyaları, coinler, rütbe ve istatistikler) şu yollarla anında silinir:</p>
+            <ol>
+                <li>Cihazınızda <strong>Ayarlar &rarr; Uygulamalar &rarr; Case Empire Simulator &rarr; Depolama</strong> yolunu açıp <strong>Depolamayı Temizle / Verileri Temizle</strong> seçeneğine dokunarak.</li>
+                <li>Veya Case Empire Simulator uygulamasını cihazınızdan <strong>kaldırarak</strong>.</li>
+            </ol>
+            <p><em>Not:</em> bu işlem veriyi yalnızca cihazınızdan kaldırır. Anonim hesabınıza bağlı bulut kopyası, siz silinmesini talep edene kadar sunucularımızda kalır (aşağıya bakın).</p>
+
+            <p><strong>2. Bulut Kaydı, Reklam ve Telemetri Verilerinin Silinmesini Talep Etme:</strong></p>
+            <p>Anonim bulut hesabınızı ve oyun verilerini ya da reklam ortaklarımız tarafından işlenen reklam tanımlayıcılarını / teknik telemetriyi sildirmek için:</p>
+            <ol>
+                <li>Veri Koruma Desteğimize <a href="mailto:nichustudios@gmail.com?subject=Data%20Deletion%20Request%20-%20Case%20Empire%20Simulator">nichustudios@gmail.com</a> adresinden, <strong>"Data Deletion Request - Case Empire Simulator"</strong> konu başlığıyla bir e-posta gönderin.</li>
+                <li>Anonim hesabınızı bulabilmemiz için oyun içi oyuncu adınızı ekleyin ve neyin silinmesini istediğinizi belirtin (bulut kaydı verileri ve/veya cihaz tanımlayıcınıza bağlı reklam kayıtları).</li>
+                <li>Talepler <strong>7 iş günü</strong> içinde işleme alınır.</li>
+            </ol>
+
+            <p><strong>3. Silinen Veri Türleri ve Saklama Takvimi:</strong></p>
+            <ul>
+                <li><strong>Yerel Oyun Verileri (Takma ad, Envanter, Bakiye):</strong> Uygulama kaldırıldığında veya uygulama depolaması temizlendiğinde <strong>anında (0 gün)</strong> silinir.</li>
+                <li><strong>Bulut Kaydı Verileri (anonim hesap kimliği, oyuncu adı, ilerleme):</strong> E-posta ile yapılan silme talebinden itibaren <strong>7 iş günü</strong> içinde silinir.</li>
+                <li><strong>Reklam ve Analitik Telemetrisi (Cihaz AAID, IP düzeyinde konum):</strong> E-posta ile iletilen talepler <strong>7 iş günü</strong> içinde işleme alınır. İş ortaklarının reklam kayıtları, <strong>30 ila 90 gün</strong> arasındaki standart saklama süreleri içinde otomatik olarak anonimleştirilir veya silinir.</li>
+            </ul>
+        </div>
+
+        <h2>6. Güvenlik ve Veri Saklama</h2>
+        <p>Oyun ilerlemenizi ve teknik verilerinizi yetkisiz erişime veya değiştirilmeye karşı korumak için makul önlemler alırız. Kişisel bilgilerinizi üçüncü taraflara satmayız.</p>
+
+        <h2>7. İletişim</h2>
+        <p>Bu Gizlilik Politikası veya veri silme haklarınız hakkında sorularınız ya da talepleriniz varsa bize ulaşın:</p>
+        <ul>
+            <li><strong>Geliştirici Destek E-postası:</strong> <a href="mailto:nichustudios@gmail.com">nichustudios@gmail.com</a></li>
+        </ul>
+        </div>
 
         <div class="footer">
             &copy; 2026 Case Empire Simulator. All rights reserved.
         </div>
     </div>
+
+    <script>
+        (function () {
+            var buttons = document.querySelectorAll('.langbar button');
+            var en = document.getElementById('en');
+            var tr = document.getElementById('tr');
+
+            function show(lang) {
+                var isTr = lang === 'tr';
+                en.hidden = isTr;
+                tr.hidden = !isTr;
+                document.documentElement.lang = isTr ? 'tr' : 'en';
+                for (var i = 0; i < buttons.length; i++) {
+                    buttons[i].setAttribute('aria-pressed', String(buttons[i].getAttribute('data-lang') === lang));
+                }
+            }
+
+            // #deletion is the anchor declared to Google Play — it must keep working
+            // in whichever language is currently shown.
+            function scrollToDeletion() {
+                var target = (tr.hidden ? en : tr).querySelector('h2[id^="deletion"]');
+                if (target) target.scrollIntoView();
+            }
+
+            for (var i = 0; i < buttons.length; i++) {
+                buttons[i].addEventListener('click', function () {
+                    var wasAtDeletion = location.hash === '#deletion' || location.hash === '#deletion-tr';
+                    show(this.getAttribute('data-lang'));
+                    if (wasAtDeletion) scrollToDeletion();
+                });
+            }
+
+            var hash = location.hash;
+            var browserIsTurkish = (navigator.language || '').toLowerCase().indexOf('tr') === 0;
+            if (hash === '#tr' || hash === '#deletion-tr' || (browserIsTurkish && hash !== '#en')) {
+                show('tr');
+            }
+            if (hash === '#deletion' || hash === '#deletion-tr') scrollToDeletion();
+        })();
+    </script>
 </body>
 </html>
